@@ -12,3 +12,8 @@ This format is also used for configuring block items.
 - `id` (required): The identifier of your item (ex. `mycraftpack:stick`)
 - `tab`: The creative tab.
   - Values: `building_blocks`, `decorations`, `redstone`, `transportation`, `misc`, `food`, `tools`, `combat`, `brewing`
+- `quirk`: The item type. Values: `none` (default), `food`
+- `food`: Food settings, loaded if `quirk` = `food`.
+  - `hungerRestored` (integer)
+  - `saturation` (float)
+  - `wolfFood` (boolean)
