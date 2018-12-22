@@ -13,6 +13,7 @@ This format is also used for configuring block items.
 - `tab`: The creative tab.
   - Values: `building_blocks`, `decorations`, `redstone`, `transportation`, `misc`, `food`, `tools`, `combat`, `brewing`
 - `quirk`: The item type. Values: `none` (default), `food`
+  - Not supported for block items.
 - `food`: Food settings, loaded if `quirk` = `food`.
   - `hungerRestored` (integer)
   - `saturation` (float)
