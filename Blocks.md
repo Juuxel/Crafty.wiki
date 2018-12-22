@@ -1,0 +1,46 @@
+Custom blocks can be added by putting a JSON file like the one below in the `blocks` directory of your craftpack.
+
+```json
+{
+  "id": "crafty:weird_sandstone",
+  "material": {
+    "base": "minecraft:sandstone",
+    "collidable": "false",
+    "sounds": "wood"
+  },
+  "quirk": "falling",
+  "item": {
+    "tab": "building_blocks"
+  },
+  "drops": [
+    {
+      "id": "crafty:sand_bricks",
+      "amount": 5
+    },
+    {
+      "id": "minecraft:redstone",
+      "amount": 2,
+      "tag": {
+        "display": {
+          "Name": "{\"text\":\"Sandy Redstone\"}",
+          "Lore": ["{\"text\":\"Dropped from weird sandstone\"}"]
+        }
+      }
+    }]
+}
+```
+
+## Properties
+- `id` (required): The identifier of your block (ex. `mycraftpack:stone`)
+- `material` (required): The material
+  - `base`: The identifier of a block used as the base
+  - `collidable`: If `false`, you can walk through the block. Either `true` or `false`.
+  - `sounds`: The sound group of the block. Values: `wood`, `gravel`, `grass`, `stone`, `metal`, `glass`, `wool`, `sand`, `snow`, `ladder`, `anvil`, `slime`, `wet_grass`, `coral`, `bamboo`, `bamboo_sapling`, `scaffolding`
+  - `hardness`, `resistance`: Floats
+  - `lightLevel`: The light level. Values: integers 0-15
+- `item`: Settings for the block item. If missing, there will be no inventory item for the block.
+  - See Items
+- `quirk`: The "block type". Values: `none`, `waterloggable`, `falling`
+- `drops`: A list of block drops. Loot tables in datapacks override this.
+  - See Item stacks
+- `shape`: A list of model elements defining the collision shape of the block.
