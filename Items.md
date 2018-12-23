@@ -18,3 +18,4 @@ This format is also used for configuring block items.
   - `hungerRestored` (integer)
   - `saturation` (float)
   - `wolfFood` (boolean)
+- `tooltip` (0.2+): The item tooltip as a list of text components.
