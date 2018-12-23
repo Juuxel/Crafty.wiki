@@ -41,7 +41,8 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
 - `item`: Settings for the block item. If missing, there will be no inventory item for the block.
   - See [Items](https://github.com/Juuxel/Crafty/wiki/Items)
 - `quirk`: The "block type". Values: `none`, `waterloggable`, `falling`
-  - If the Towelette mod is present, the quirk `fluidloggable` (0.2+: `craftycompat:fluidloggable`) is added.
+  - If the Towelette mod is present, the quirk `fluidloggable` (0.2+: `towelette:fluidloggable`) is added.
+  - (0.2+) If Watered Down is present, the quirk `watereddown:fluidloggable` is added.
 - `drops`: A list of block drops. Loot tables in datapacks override this.
   - See [Item stacks](https://github.com/Juuxel/Crafty/wiki/Item-stacks)
 - `shape`: A list of model elements defining the collision shape of the block.
