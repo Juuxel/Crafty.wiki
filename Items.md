@@ -9,7 +9,8 @@ This format is also used for configuring block items.
 ```
 
 ## Properties
-- `id` (required): The identifier of your item (ex. `mycraftpack:stick`)
+- `id` (required*): The identifier of your item (ex. `mycraftpack:stick`)
+  - \*Not required for block items.
 - `tab`: The creative tab.
   - Values: `building_blocks`, `decorations`, `redstone`, `transportation`, `misc`, `food`, `tools`, `combat`, `brewing`
 - `quirk`: The item type. Values: `none` (default), `food`
