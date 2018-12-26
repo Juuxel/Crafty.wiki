@@ -1,4 +1,4 @@
-Custom items can be added by putting a JSON file like the one below in the items directory of your craftpack.
+Custom items can be added by putting a JSON file like the one below in the `items` directory of your content pack.
 This format is also used for configuring block items.
 
 ```json
