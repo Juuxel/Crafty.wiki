@@ -1,4 +1,4 @@
-Custom blocks can be added by putting a JSON file like the one below in the `blocks` directory of your craftpack.
+Custom blocks can be added by putting a JSON file like the one below in the `blocks` directory of your content pack.
 
 ```json
 {
@@ -42,8 +42,9 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
   - Does _not_ require the `id` field. If present, the field will be ignored.
   - See [Items](https://github.com/Juuxel/Crafty/wiki/Items)
 - `quirk`: The "block type". Values: `none`, `waterloggable`, `falling`
-  - If the Towelette mod is present, the quirk `fluidloggable` (0.2+: `towelette:fluidloggable`) is added.
-  - (0.2+) If Watered Down is present, the quirk `watereddown:fluidloggable` is added.
+  - If Towelette is present, the quirk `towelette:fluidloggable` is added.
+  - If Watered Down is present, the quirk `watereddown:fluidloggable` is added.
 - `drops`: A list of block drops. Loot tables in datapacks override this.
   - See [Item stacks](https://github.com/Juuxel/Crafty/wiki/Item-stacks)
 - `shape`: A list of model elements defining the collision shape of the block.
+- `onActivate`, `onPlaced`, `onBreak`: World events.
