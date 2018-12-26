@@ -38,6 +38,7 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
   - `sounds`: The sound group of the block. Values: `wood`, `gravel`, `grass`, `stone`, `metal`, `glass`, `wool`, `sand`, `snow`, `ladder`, `anvil`, `slime`, `wet_grass`, `coral`, `bamboo`, `bamboo_sapling`, `scaffolding`
   - `hardness`, `resistance`: Floats
   - `lightLevel`: The light level. Values: integers 0-15
+  - `redstonePower`: The redstone level given by the block. Values: integers 0-15
 - `item`: Settings for the block item. If missing, there will be no inventory item for the block.
   - Does _not_ require the `id` field. If present, the field will be ignored.
   - See [Items](https://github.com/Juuxel/Crafty/wiki/Items)
