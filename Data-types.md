@@ -1,0 +1,8 @@
+- Particles:
+  - `particle`: The particle name and properties, using the /particle command format.
+    - See [/particle](https://minecraft.gamepedia.com/Commands/particle) on Minecraft Wiki.
+  - [x, y, z]Offset: The offset from the event position.
+  - velocity[X, Y, Z]: The velocity in that direction.
+- Status effects:
+  - Uses the potion effect format.
+    - See [Entity format: area_effect_cloud](https://minecraft.gamepedia.com/Chunk_format#Entity_format) on Minecraft Wiki.
