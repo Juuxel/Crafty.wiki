@@ -5,4 +5,4 @@
   - velocity[X, Y, Z]: The velocity in that direction.
 - Status effects:
   - Use the potion effect format.
-    - See [Entity format: area_effect_cloud](https://minecraft.gamepedia.com/Chunk_format#Other) on Minecraft Wiki.
+    - See the `Effects` tag of [area_effect_cloud](https://minecraft.gamepedia.com/Chunk_format#Other) on Minecraft Wiki.
