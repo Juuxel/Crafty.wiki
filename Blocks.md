@@ -2,7 +2,6 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
 
 ```json
 {
-  "id": "crafty:weird_sandstone",
   "material": {
     "base": "minecraft:sandstone",
     "collidable": "false",
@@ -31,7 +30,6 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
 ```
 
 ## Properties
-- `id` (required): The identifier of your block (ex. `mycraftpack:stone`)
 - `material` (required): The material
   - `base`: The identifier of a block used as the base
   - `collidable`: If `false`, you can walk through the block. Either `true` or `false`.
