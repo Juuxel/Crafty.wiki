@@ -1,0 +1,28 @@
+- Added automatic ID detection
+  - The `id` property of content JSONs has been removed
+- Added **world events** for various interactions
+  - Currently supported: block activation, placing and breaking, item usage, food consumption
+  - World events can:
+    - Spawn particles and items
+    - Play sounds
+    - Display chat and action bar messages
+    - Add status effects
+- **Blocks**
+  - Added redstone signals to blocks
+- **Item stacks**
+  - Added randomized stack sizes
+- **Items**
+  - Added more food properties
+  - Added glowing items
+  - Added tooltips
+- **Item groups**
+  - Added support for custom item groups
+  - Added support for using other mods' item groups
+- Added support for custom **paintings**
+  - Paintings require Palette
+- **Compat**
+  - Added support for Watered Down and Palette
+  - Renamed the `fluidloggable` quirk to `towelette:fluidloggable`
+- **Internal**
+  - Removed a lot of hardcoding
+  - Switched to MC registries instead of maps for quirks
