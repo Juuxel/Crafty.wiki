@@ -16,4 +16,5 @@ Item stacks are defined as JSON objects:
 ## Properties
 - `id` (required): the item ID
 - `amount`: the amount of items (default: 1)
+  - Can also be a range: `{"from": 1, "to": 10}`
 - `tag`: the NBT tag
