@@ -8,7 +8,7 @@
 World events are used for placing, breaking and right clicking blocks, as well as using items.
 
 **Properties**  
-No properties are required.
+All properties are optional.
 
 - `sound`: A sound event that gets played.
 - `spawnItems`: A list of item stacks that get spawned.
