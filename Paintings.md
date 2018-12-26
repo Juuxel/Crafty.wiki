@@ -2,7 +2,6 @@ If the Palette mod is found, you can add custom paintings.
 
 ```json
 {
-  "id": "craftytest:blah",
   "width": 16,
   "height": 16,
   "textureX": 0,
@@ -12,9 +11,9 @@ If the Palette mod is found, you can add custom paintings.
 ```
 
 **Properties**  
+All properties are required.  
 All texture properties are based on a 256x256 grid.
 
-- `id`: An identifier.
 - `width`: The width in pixels, 1 block length being 16 pixels.
 - `height`: The height in pixels, 1 block length being 16 pixels.
 - `textureX`: The left X coordinate of the texture.
