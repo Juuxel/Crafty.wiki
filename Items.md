@@ -3,14 +3,11 @@ This format is also used for configuring block items.
 
 ```json
 {
-  "id": "crafty:stone_rod",
   "tab": "misc"
 }
 ```
 
 ## Properties
-- `id` (required*): The identifier of your item (ex. `mypack:stick`)
-  - \*Not required for block items.
 - `tab`: The creative tab identifier (vanilla tabs aren't namespaced).
 - `quirk`: The item type. Values: `none` (default), `food`
   - Not supported for block items.
