@@ -1,6 +1,7 @@
 ```json
 {
-  "sound": "entity.cow.ambient"
+  "sound": "entity.cow.ambient",
+  "actionBarMessage": {"text": "moo"}
 }
 ```
 
