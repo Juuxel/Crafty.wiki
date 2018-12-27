@@ -20,6 +20,8 @@
   - Added support for using other mods' item groups
 - Added support for custom **paintings**
   - Paintings require Palette
+- **Sounds**
+  - Added support for custom sound events and block sound groups
 - **Compat**
   - Added support for Watered Down and Palette
   - Renamed the `fluidloggable` quirk to `towelette:fluidloggable`
