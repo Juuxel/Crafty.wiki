@@ -4,7 +4,7 @@
 [[Content packs]]  
 [[Blocks]]  
 [[Items]]  
-[[Item groups]]  
+[[Item groups]] (creative tabs)  
 [[Paintings]]  
 [[Sounds]]
 
