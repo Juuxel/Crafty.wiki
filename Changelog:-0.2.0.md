@@ -1,26 +1,26 @@
-- Added automatic ID detection
+- Added [[automatic ID detection]]
   - The `id` property of content JSONs has been removed
-- Added **world events** for various interactions
+- Added **[[world events]]** for various interactions
   - Currently supported: block activation, placing and breaking, item usage, food consumption
   - World events can:
     - Spawn particles and items
     - Play sounds
     - Display chat and action bar messages
     - Add status effects
-- **Blocks**
+- **[[Blocks]]**
   - Added redstone signals to blocks
-- **Item stacks**
+- **[[Item stacks]]**
   - Added randomized stack sizes
-- **Items**
+- **[[Items]]**
   - Added more food properties
   - Added glowing items
   - Added tooltips
-- **Item groups**
+- **[[Item groups]]** (creative tabs)
   - Added support for custom item groups
   - Added support for using other mods' item groups
-- Added support for custom **paintings**
+- Added support for custom **[[paintings]]**
   - Paintings require Palette
-- **Sounds**
+- **[[Sounds]]**
   - Added support for custom sound events and block sound groups
 - **Compat**
   - Added support for Watered Down and Palette
