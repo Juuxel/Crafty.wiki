@@ -33,7 +33,8 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
 - `material` (required): The material
   - `base`: The identifier of a block used as the base
   - `collidable`: If `false`, you can walk through the block. Either `true` or `false`.
-  - `sounds`: The sound group of the block. Values: `wood`, `gravel`, `grass`, `stone`, `metal`, `glass`, `wool`, `sand`, `snow`, `ladder`, `anvil`, `slime`, `wet_grass`, `coral`, `bamboo`, `bamboo_sapling`, `scaffolding`
+  - `sounds`: The sound group of the block.
+    - Vanilla values: `wood`, `gravel`, `grass`, `stone`, `metal`, `glass`, `wool`, `sand`, `snow`, `ladder`, `anvil`, `slime`, `wet_grass`, `coral`, `bamboo`, `bamboo_sapling`, `scaffolding`
   - `hardness`, `resistance`: Floats
   - `lightLevel`: The light level. Values: integers 0-15
   - `redstonePower`: The redstone level given by the block. Values: integers 0-15
