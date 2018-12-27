@@ -1,3 +1,4 @@
+## Crafty Wiki
 [[Home]]
 
 **Adding content**  
