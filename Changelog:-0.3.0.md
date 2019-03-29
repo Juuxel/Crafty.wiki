@@ -1,4 +1,7 @@
 - Updated for Minecraft 19w13a
 - Added [JSON5](https://json5.org/) support for content files (Use .json5 as the extension for those)
-- More falling block settings
-- New food settings, doesn't require a quirk anymore
+- **Blocks**
+  - More falling block settings
+  - Replaced `shape` with `outlineShape` and `collisionShape`
+- **Items**
+  - New food settings, doesn't require a quirk anymore
