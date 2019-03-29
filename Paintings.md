@@ -1,3 +1,5 @@
+**NOTE: Paintings are currently disabled as Palette is unmaintained (for now).**
+
 If the Palette mod is found, you can add custom paintings.
 
 ```json
