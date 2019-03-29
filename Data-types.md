@@ -6,3 +6,5 @@
 - Status effects:
   - Use the potion effect format.
     - See the `Effects` tag of [area_effect_cloud](https://minecraft.gamepedia.com/Chunk_format#Other) on Minecraft Wiki.
+- Block states:
+  - Use the /setblock command format. See [/setblock](https://minecraft.gamepedia.com/Commands/setblock) on Minecraft Wiki.
