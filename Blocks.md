@@ -11,6 +11,7 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
   "item": {
     "tab": "building_blocks"
   },
+  "outlineShape": [{"from": [0, 0, 0], "to": [16, 8, 16]}],
   "drops": [
     {
       "id": "crafty:sand_bricks",
@@ -46,5 +47,6 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
   - (Before 0.3.0) If Watered Down is present, the quirk `watereddown:fluidloggable` is added.
 - `drops`: A list of block drops. Loot tables in datapacks override this.
   - See [Item stacks](https://github.com/Juuxel/Crafty/wiki/Item-stacks)
-- `shape`: A list of model elements defining the collision shape of the block.
+- `outlineShape`: A list of model elements defining the outline shape of the block.
+- `collisionShape`: A list of model elements defining the collision shape of the block. If this is not present, the outline shape will be used instead.
 - `onActivate`, `onPlaced`, `onBreak`: World events.
