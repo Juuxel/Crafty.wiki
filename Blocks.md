@@ -50,3 +50,8 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
 - `outlineShape`: A list of model elements defining the outline shape of the block.
 - `collisionShape`: A list of model elements defining the collision shape of the block. If this is not present, the outline shape will be used instead.
 - `onActivate`, `onPlaced`, `onBreak`: World events.
+- `falling`: Can be optionally used to set additional settings for `falling` blocks.
+  - `hurtsEntities` (true/false, default: false): Hurts entities when falling.
+  - `breakingState` (a block state, see [[Data types]])
+  - `breakingChance` (double, default: 0.2): The chance to convert this block to `breakingState` and run `onBreaking` when this block falls. Will not convert if `breakingState` is not set.
+  - `onLanding`, `onBreaking`: World events.
