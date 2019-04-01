@@ -1,4 +1,4 @@
-**Crafty II** is a full overhaul of Crafty. Instead of boring JSONs or hacky JSON5s, it uses the perfect format – *s-expressions*.
+**Crafty II** is a full overhaul of Crafty. Instead of boring JSONs or hacky JSON5s, it uses the perfect format – *s-expressions*, placed in `.sexp` files in the familiar locations.
 
 **Before**  
 ```json
