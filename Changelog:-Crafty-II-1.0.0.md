@@ -20,16 +20,12 @@
 ```
 (dict
   (material (dict
-    (base minecraft:dirt)
-  ))
+    (base minecraft:dirt)))
   (item (dict
-    (tab building_blocks)
-  ))
+    (tab building_blocks)))
   (outlineShape (list (dict
     (from (list 6 0 6))
-    (to (list 10 16 10))
-  )))
-)
+    (to (list 10 16 10))))))
 ```
 
 Crafty II uses [jsexp](https://github.com/julianmendez/jsexp/) for parsing s-exps.
