@@ -31,3 +31,5 @@
   )))
 )
 ```
+
+Crafty II uses [jsexp](https://github.com/julianmendez/jsexp/) for parsing s-exps.
