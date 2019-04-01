@@ -19,4 +19,5 @@
 
 **Changelogs**  
 [[Changelog: 0.2.0]]  
-[[Changelog: 0.3.0]]
+[[Changelog: 0.3.0]]  
+[[Changelog: Crafty II 1.0.0]]
