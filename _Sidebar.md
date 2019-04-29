@@ -2,7 +2,7 @@
 [[Home]]
 
 **Tutorial (WIP)**  
-[[Tutorial: 1. Content packs and blocks]]
+[[1. Content packs and blocks|Tutorial: 1. Content packs and blocks]]
 
 **Adding content**  
 [[Content packs]]  
