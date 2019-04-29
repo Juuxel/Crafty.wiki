@@ -1,6 +1,9 @@
 ### Crafty Wiki
 [[Home]]
 
+**Tutorial (WIP)**  
+[[Tutorial: 1. Content packs and blocks]]
+
 **Adding content**  
 [[Content packs]]  
 [[Blocks]]  
