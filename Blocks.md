@@ -39,6 +39,10 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
   - `hardness`, `resistance`: Floats
   - `lightLevel`: The light level. Values: integers 0-15
   - `redstonePower`: The redstone level given by the block. Values: integers 0-15
+  - `renderLayer` (added in 0.3.2): The render layer. Values:
+    - `solid`: the default, a solid block
+    - `cutout`: used for transparent blocks
+    - `translucent`: used for translucent blocks
 - `item`: Settings for the block item. If missing, there will be no inventory item for the block.
   - Does _not_ require the `id` field. If present, the field will be ignored.
   - See [Items](https://github.com/Juuxel/Crafty/wiki/Items)
