@@ -43,7 +43,9 @@ Custom blocks can be added by putting a JSON file like the one below in the `blo
     - `solid`: the default, a solid block
     - `cutout`: used for transparent blocks
     - `translucent`: used for translucent blocks
-- `item`: Settings for the block item. If missing, there will be no inventory item for the block.
+- `item`: Settings for the block item.
+  - (Before 0.4.0) If missing, there will be no inventory item for the block.
+  - (After 0.4.0) To remove a block item, set `"item": null` in your block JSON.
   - See [Items](https://github.com/Juuxel/Crafty/wiki/Items)
 - `quirk`: The "block type". Values: `none`, `waterloggable`, `falling`
   - If Towelette is present, the quirk `towelette:fluidloggable` is added.
